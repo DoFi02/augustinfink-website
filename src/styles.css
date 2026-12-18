@@ -1,17 +1,41 @@
-:root {
-  --exa-white: #ffffff;
-  --exa-fill: #f5f5f5;
-  --exa-rule: #e5e5e5;
-  --exa-black: #000000;
-  --exa-ink-muted: rgba(0, 0, 0, 0.62);
-  --exa-ink-subtle: rgba(0, 0, 0, 0.45);
-  --exa-blue: #1018eb;
-  --exa-blue-deep: #0b16d8;
-  --exa-lime: #83ff89;
+@font-face {
+  font-family: "Newsreader";
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url("/public/fonts/newsreader-latin-wght-normal.woff2") format("woff2");
+}
 
-  --exa-font-serif: "Martina Plantijn", "Newsreader", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
-  --exa-font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
-  --exa-font-mono: "JetBrains Mono", "SF Mono", Menlo, Monaco, Consolas, monospace;
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/public/fonts/inter-latin-wght-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  font-style: normal;
+  font-weight: 100 800;
+  font-display: swap;
+  src: url("/public/fonts/jetbrains-mono-latin-wght-normal.woff2") format("woff2");
+}
+
+:root {
+  --af-white: #ffffff;
+  --af-fill: #f5f5f5;
+  --af-rule: #e5e5e5;
+  --af-black: #000000;
+  --af-ink-muted: rgba(0, 0, 0, 0.62);
+  --af-ink-subtle: rgba(0, 0, 0, 0.45);
+  --af-blue: #1018eb;
+  --af-blue-deep: #0b16d8;
+  --af-lime: #83ff89;
+
+  --af-font-serif: "Newsreader", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --af-font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --af-font-mono: "JetBrains Mono", "SF Mono", Menlo, Monaco, Consolas, monospace;
 
   --pad-x: clamp(24px, 3.2vw, 52px);
   --pad-y: clamp(22px, 3vh, 40px);
@@ -37,16 +61,16 @@ a {
 }
 
 /* ==========================================================================
-   HOME PAGE — Full-Bleed Exa Electric Blue (#1018eb) + 3D Graph Globe
+   HOME PAGE — Full-Bleed Signal Blue (#1018eb) + 3D Graph Globe
    ========================================================================== */
 
 body.page-home {
   height: 100vh;
   height: 100dvh;
   overflow: hidden;
-  background: linear-gradient(180deg, var(--exa-blue) 0%, var(--exa-blue-deep) 100%);
-  color: var(--exa-white);
-  font-family: var(--exa-font-sans);
+  background: linear-gradient(180deg, var(--af-blue) 0%, var(--af-blue-deep) 100%);
+  color: var(--af-white);
+  font-family: var(--af-font-sans);
   position: relative;
 }
 
@@ -68,7 +92,7 @@ body.page-home {
 
 .wordmark {
   display: inline-block;
-  font-family: var(--exa-font-serif);
+  font-family: var(--af-font-serif);
   font-weight: 400;
   font-size: clamp(1.5rem, 1.9vw, 2.1rem);
   letter-spacing: -0.02em;
@@ -86,12 +110,11 @@ body.page-home {
 .legal-links {
   display: flex;
   gap: clamp(18px, 2.4vw, 32px);
-  font-family: var(--exa-font-mono);
+  font-family: var(--af-font-mono);
   font-size: 11px;
   line-height: 1;
   letter-spacing: 0.05em;
   text-transform: uppercase;
-  font-feature-settings: "zero" 1;
 }
 
 body.page-home .legal-links {
@@ -103,11 +126,11 @@ body.page-home .legal-links a {
 }
 
 body.page-home .legal-links a:hover {
-  color: var(--exa-white);
+  color: var(--af-white);
 }
 
 /* ==========================================================================
-   LEGAL PAGES (Impressum & Datenschutz) — Crisp Exa Editorial Light (#ffffff)
+   LEGAL PAGES (Impressum & Datenschutz) — Editorial Light (#ffffff)
    ========================================================================== */
 
 body.page-legal {
@@ -115,9 +138,9 @@ body.page-legal {
   min-height: 100dvh;
   display: flex;
   flex-direction: column;
-  background: var(--exa-white);
-  color: var(--exa-black);
-  font-family: var(--exa-font-sans);
+  background: var(--af-white);
+  color: var(--af-black);
+  font-family: var(--af-font-sans);
   font-size: 15px;
   line-height: 1.6;
   letter-spacing: 0.01em;
@@ -128,21 +151,27 @@ body.page-legal {
   align-items: center;
   justify-content: space-between;
   padding: clamp(20px, 2.8vh, 32px) var(--pad-x);
-  border-bottom: 1px solid var(--exa-rule);
+  border-bottom: 1px solid var(--af-rule);
 }
 
 .back-link {
-  font-family: var(--exa-font-mono);
+  font-family: var(--af-font-mono);
   font-size: 11px;
   letter-spacing: 0.05em;
   text-transform: uppercase;
-  color: var(--exa-ink-subtle);
-  font-feature-settings: "zero" 1;
+  color: var(--af-ink-subtle);
   transition: color 160ms ease;
 }
 
+.back-arrow {
+  display: inline-block;
+  width: 0.6em;
+  height: 0.6em;
+  vertical-align: 0.06em;
+}
+
 .back-link:hover {
-  color: var(--exa-blue);
+  color: var(--af-blue);
 }
 
 .legal-main {
@@ -154,27 +183,26 @@ body.page-legal {
 
 .legal-eyebrow {
   margin: 0 0 14px;
-  font-family: var(--exa-font-mono);
+  font-family: var(--af-font-mono);
   font-size: 11px;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: var(--exa-blue);
-  font-feature-settings: "zero" 1;
+  color: var(--af-blue);
 }
 
 .legal-main h1 {
   margin: 0 0 clamp(32px, 5vh, 52px);
-  font-family: var(--exa-font-serif);
+  font-family: var(--af-font-serif);
   font-weight: 400;
   font-size: clamp(2.4rem, 5vw, 3.8rem);
   line-height: 1.02;
   letter-spacing: -0.02em;
-  color: var(--exa-black);
+  color: var(--af-black);
 }
 
 .legal-section {
   padding-top: 24px;
-  border-top: 1px solid var(--exa-rule);
+  border-top: 1px solid var(--af-rule);
 }
 
 .legal-section + .legal-section {
@@ -183,18 +211,17 @@ body.page-legal {
 
 .legal-section h2 {
   margin: 0 0 12px;
-  font-family: var(--exa-font-mono);
+  font-family: var(--af-font-mono);
   font-weight: 400;
   font-size: 11px;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: var(--exa-ink-subtle);
-  font-feature-settings: "zero" 1;
+  color: var(--af-ink-subtle);
 }
 
 .legal-section p {
   margin: 0;
-  color: var(--exa-ink-muted);
+  color: var(--af-ink-muted);
 }
 
 .legal-section p + p {
@@ -202,14 +229,14 @@ body.page-legal {
 }
 
 .legal-section a {
-  color: var(--exa-blue);
+  color: var(--af-blue);
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.2em;
 }
 
 .legal-section a:hover {
-  color: var(--exa-black);
+  color: var(--af-black);
 }
 
 .legal-footer {
@@ -217,12 +244,12 @@ body.page-legal {
   align-items: center;
   justify-content: space-between;
   padding: clamp(20px, 2.6vh, 28px) var(--pad-x);
-  border-top: 1px solid var(--exa-rule);
+  border-top: 1px solid var(--af-rule);
 }
 
 .legal-footer .legal-links {
   margin-left: auto;
-  color: var(--exa-ink-subtle);
+  color: var(--af-ink-subtle);
 }
 
 .legal-footer .legal-links a {
@@ -231,7 +258,7 @@ body.page-legal {
 
 .legal-footer .legal-links a:hover,
 .legal-footer .legal-links a[aria-current="page"] {
-  color: var(--exa-blue);
+  color: var(--af-blue);
 }
 
 @media (max-width: 720px) {
