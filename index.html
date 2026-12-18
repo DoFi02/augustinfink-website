@@ -3,67 +3,40 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Infrastruktur für die physische Welt."
-    />
+    <meta name="description" content="Augustin Fink" />
+    <meta name="theme-color" content="#1018eb" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Augustin Fink" />
-    <meta property="og:title" content="Infrastruktur für die physische Welt" />
-    <meta
-      property="og:description"
-      content="Augustin Fink"
-    />
+    <meta property="og:title" content="Augustin Fink" />
+    <meta property="og:description" content="Augustin Fink" />
     <meta property="og:url" content="https://augustinfink.de/" />
-    <meta
-      property="og:image"
-      content="https://augustinfink.de/public/og-preview-v2.jpg"
-    />
+    <meta property="og:image" content="https://augustinfink.de/public/og-preview-v2.jpg" />
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta
-      property="og:image:alt"
-      content="Augustin Fink - Infrastruktur für die physische Welt"
-    />
+    <meta property="og:image:alt" content="Augustin Fink" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Infrastruktur für die physische Welt" />
-    <meta
-      name="twitter:description"
-      content="Augustin Fink"
-    />
-    <meta
-      name="twitter:image"
-      content="https://augustinfink.de/public/og-preview-v2.jpg"
-    />
+    <meta name="twitter:title" content="Augustin Fink" />
+    <meta name="twitter:description" content="Augustin Fink" />
+    <meta name="twitter:image" content="https://augustinfink.de/public/og-preview-v2.jpg" />
     <title>Augustin Fink</title>
     <link rel="icon" href="/public/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="/src/styles.css" />
   </head>
-  <body>
-    <main class="page-shell" aria-label="Augustin Fink">
-      <header class="site-header">
-        <a class="wordmark" href="/" aria-label="Augustin Fink Startseite">
-          <span>Augustin</span>
-          <span>Fink</span>
-        </a>
-      </header>
+  <body class="page-home">
+    <canvas id="stage" aria-label="Augustin Fink"></canvas>
 
-      <section class="quiet-field" aria-label="Kreisverkehr Grafik">
-        <iframe
-          class="roundabout-embed"
-          src="/public/assets/roundabout/kvp.html"
-          title="Kreisverkehr Schleppkurve"
-          loading="eager"
-        ></iframe>
-      </section>
+    <header class="home-header">
+      <a class="wordmark" href="/" aria-label="Augustin Fink Startseite">Augustin Fink</a>
+    </header>
 
-      <footer class="site-footer">
-        <nav class="legal-links" aria-label="Rechtliches">
-          <a href="/impressum/">Impressum</a>
-          <a href="/datenschutz/">Datenschutz</a>
-        </nav>
-      </footer>
-    </main>
+    <footer class="home-footer">
+      <nav class="legal-links" aria-label="Rechtliches">
+        <a href="/impressum/">Impressum</a>
+        <a href="/datenschutz/">Datenschutz</a>
+      </nav>
+    </footer>
+
+    <script src="/src/globe.js" defer></script>
   </body>
 </html>

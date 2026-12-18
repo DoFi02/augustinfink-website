@@ -3,22 +3,23 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Impressum - Augustin Fink</title>
+    <meta name="theme-color" content="#ffffff" />
+    <title>Impressum — Augustin Fink</title>
     <link rel="icon" href="/public/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="/src/styles.css" />
   </head>
-  <body>
-    <main class="page-shell legal-shell" aria-label="Impressum">
-      <header class="site-header">
-        <a class="wordmark" href="/" aria-label="Augustin Fink Startseite">
-          <span>Augustin</span>
-          <span>Fink</span>
-        </a>
-      </header>
+  <body class="page-legal">
+    <header class="legal-header">
+      <a class="wordmark" href="/" aria-label="Augustin Fink Startseite">Augustin Fink</a>
+      <a class="back-link" href="/">← Startseite</a>
+    </header>
 
-      <section class="legal-content">
-        <h1>Impressum</h1>
-        <h2>Angaben gemaess § 5 DDG</h2>
+    <main class="legal-main" aria-label="Impressum">
+      <p class="legal-eyebrow">Rechtliches</p>
+      <h1>Impressum</h1>
+
+      <section class="legal-section">
+        <h2>01 / Angaben gemäß § 5 DDG</h2>
         <p>
           Dominik Fink<br />
           Leopold Augustin<br />
@@ -26,23 +27,29 @@
           59069 Hamm<br />
           Deutschland
         </p>
-        <h2>Kontakt</h2>
+      </section>
+
+      <section class="legal-section">
+        <h2>02 / Kontakt</h2>
         <p>
           E-Mail: <a href="mailto:dominik.fink@augustinfink.de">dominik.fink@augustinfink.de</a>
         </p>
-        <h2>Verantwortlich fuer den Inhalt</h2>
+      </section>
+
+      <section class="legal-section">
+        <h2>03 / Verantwortlich für den Inhalt</h2>
         <p>
-          Verantwortlich fuer den Inhalt dieser Website sind Dominik Fink und
+          Verantwortlich für den Inhalt dieser Website sind Dominik Fink und
           Leopold Augustin.
         </p>
       </section>
-
-      <footer class="site-footer">
-        <nav class="legal-links" aria-label="Rechtliches">
-          <a href="/impressum/">Impressum</a>
-          <a href="/datenschutz/">Datenschutz</a>
-        </nav>
-      </footer>
     </main>
+
+    <footer class="legal-footer">
+      <nav class="legal-links" aria-label="Rechtliches">
+        <a href="/impressum/" aria-current="page">Impressum</a>
+        <a href="/datenschutz/">Datenschutz</a>
+      </nav>
+    </footer>
   </body>
 </html>
